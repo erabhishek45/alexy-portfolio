@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexy Portfolio | FullStack Developer</title>
+    <!-- Bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- font awesome icon-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+     <!-- Google font Saira -->
+    <link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- AOS css -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <!-- brand/log -->
+             <a href="#home" class="navbar-brand">
+                Alexy <span>Portfolio</span>
+             </a>
+
+             <!-- toggle button (mobile view) -->
+            <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            >
+             <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- collapsible menu section -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- navigation link -->
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section  class="hero">
+        <!-- particle background container -->
+        <div id="particles-js"></div>
+
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- left side content -->
+                <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-duration="1000">
+
+                    <!-- Badge /role title -->
+                    <span class="hero-badge">
+                        Full Stack Developer
+                    </span>
+
+                    <!-- Main heading -->
+                    <h1 class="display-4 fw-bold mb-3">
+                        Hi, I’m Alexy  Fullstack Developer <br>
+                        <!-- Turning Ideas Into Digital Reality -->
+                    </h1>
+
+                    <!-- short description -->
+                    <p class="lead mb-4">
+                        <!-- I create beautiful, functional, and user-centered digital 
+                    experiences that help businesses grow and stand out in 
+                    the digital landscape.</p> -->
+                    Passionate developer focused on building modern web applications.
+                    I write clean, efficient, and scalable code.
+                    Turning ideas into seamless digital experiences.
+                    </p>
+
+                    <!-- button section -->
+                    <div class="d-flex gap-3">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-primary">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right side content (profile iamge section) -->
+                <div class="col-lg-6 text-center mt-5 mt-lg-0" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="profile-container">
+                        <!-- backgrond shap -->
+                        <div class="profile-bg"></div>
+
+                        <!-- profile image -->
+                        <img src="./assets/images/profileImg.avif" alt="profile" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <!-- section heading -->
+            <h2 class="section-title" data-aos="fade-up">
+                About Me
+            </h2>
+
+            <!-- About card wrapper -->
+            <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                <!-- main layout 2 columns -->
+                <div class="row">
+                    <!-- left column -->
+                    <div class="col-lg-6">
+                        <!-- lead -->
+                        <p class="lead">I'm a passionate developer with over 5 years of experience creating digital products that users love.</p>
+
+                        <p>My expertise lies in combining creative design with technical implementation to deliver seamless user experiences. I believe in a collaborative approach to projects, working closely with clients to bring their vision to life.</p>
+
+                        <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying the outdoors.</p>
+                    </div>
+
+                    <!-- Right column -->
+                    <div class="col-lg-6">
+                        <div class="row">
+                            <!-- card1 -->
+                            <div class="col-6 mb-4">
+                                <div class="stat-card" data-aos="flip-left" data-aos-delay="200">
+                                    <div class="stat-number"> 42+</div>
+                                    <p>Projects Completed</p>
+                                </div>
+                            </div>
+
+                            <!-- card2 -->
+                            <div class="col-6 mb-4">
+                                <div class="stat-card" data-aos="flip-left" data-aos-delay="200">
+                                    <div class="stat-number"> 5+</div>
+                                    <p>Years Experience</p>
+                                </div>
+                            </div>
+
+                            <!-- card3 -->
+                            <div class="col-6 mb-4">
+                                <div class="stat-card" data-aos="flip-left" data-aos-delay="200">
+                                    <div class="stat-number"> 36+</div>
+                                    <p>Happy Clients</p>
+                                </div>
+                            </div>
+
+                            <!-- card4 -->
+                            <div class="col-6 mb-4">
+                                <div class="stat-card" data-aos="flip-left" data-aos-delay="200">
+                                    <div class="stat-number"> 12+</div>
+                                    <p>Awards Received</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-dark-custom">
+        <div class="container">
+            <!-- section title -->
+            <h2 class="section-title" data-aos="fade-up">
+                My Skills
+            </h2>
+
+            <!-- skill wrapper -->
+            <div class="skills-container" data-aos="fade-up" data-aos-delay="200">
+                <!-- skill grid -->
+                <div class="row g-4">
+                    <!-- skill1 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="300">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+
+                            <h4>React Development</h4>
+                            <p>Building modern, responsive user interfaces 
+                            with React and related technologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- skill 2 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="400">
+                            <div class="skill-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+
+                            <h4>Backend Development</h4>
+                            <p>Creating robust server-side applications 
+                            with Node.js, Express, and databases.</p>
+                        </div>
+                    </div>
+
+                    <!-- skill 3 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="500">
+                            <div class="skill-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+
+                            <h4>Mobile Development</h4>
+                            <p>Developing cross-platform mobile applications 
+                            with React Native and Flutter.</p>
+                        </div>
+                    </div>
+
+                    <!-- skill 4 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="600">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+
+                            <h4>Database Mangaement</h4>
+                            <p>Working with SQL and NoSQL databases 
+                            to store and manage application data.</p>
+                        </div>
+                    </div>
+
+                    <!-- skill 5 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="700">
+                            <div class="skill-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+
+                            <h4>Clound Services</h4>
+                            <p>Deploying and managing applications 
+                            on cloud platforms like AWS and Azure.</p>
+                        </div>
+                    </div>
+
+                    <!-- skills 6 -->
+                    <div class="col-md-4">
+                        <div class="skill-card" data-aos="flip-up" data-aos-delay="800">
+                            <div class="skill-icon">
+                                <i class="fas fa-code-branch"></i>
+                            </div>
+
+                            <h4>DevOps</h4>
+                            <p>Implementing CI/CD pipelines and automation 
+                            for efficient development workflows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="projects">
+        <div class="container">
+            <!-- Section heading -->
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                Featured Project
+            </h2>
+
+            <!-- Project grid layout -->
+            <div class="row g-4">
+                <!-- project card 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                        <!-- image -->
+                        <img src="./assets/images/project1Img.avif" alt="Project 1" class="project-img">
+
+                        <!-- project content -->
+                        <div class="project-content">
+                            <!-- technology tags -->
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Node.js</span>
+                            </div>
+
+                            <!-- title -->
+                            <h4>E-commerce Plateform</h4>
+                            <p>A full-stack e-commerce solution with product 
+                                management, cart, and payment integration.</p>
+
+                            <a href="" class="btn btn-outline-primary mt-3">
+                                <span>View Project</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                        <!-- image -->
+                        <img src="./assets/images/project2Img.avif" alt="Project 2" class="project-img">
+
+                        <!-- project content -->
+                        <div class="project-content">
+                            <!-- technology tags -->
+                            <div class="project-tags">
+                                <span class="project-tag">React Native</span>
+                                <span class="project-tag">Firebase</span>
+                            </div>
+
+                            <!-- title -->
+                            <h4>Fitness App</h4>
+                            <p>A mobile application for tracking workouts, 
+                            nutrition, Diet and fitness progress.</p>
+
+                            <a href="" class="btn btn-outline-primary mt-3">
+                                <span>View Project</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project card 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                        <!-- image -->
+                        <img src="./assets/images/project3Img.avif" alt="Project 3" class="project-img">
+
+                        <!-- project content -->
+                        <div class="project-content">
+                            <!-- technology tags -->
+                            <div class="project-tags">
+                                <span class="project-tag">Vue.js</span>
+                                <span class="project-tag">MongoDB</span>
+                            </div>
+
+                            <!-- title -->
+                            <h4>Analytic Dashboard</h4>
+                            <p>A comprehensive dashboard for visualizing 
+                            business metrics and data analytics.</p>
+
+                            <a href="" class="btn btn-outline-primary mt-3">
+                                <span>View Project</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="bg-dark-custom">
+        <div class="container">
+            <!-- Section heading -->
+            <h2 class="section-title" data-aos="fade-up">
+                Work Experience
+            </h2>
+
+            <!-- Timeline wrapper -->
+            <div class="timeline">
+                <!-- timeline 1 -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+                    <!-- icon -->
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+
+                    <!-- content -->
+                    <div class="timeline-content">
+                        <h4>Senior Full Stack Developer</h4>
+                        <h5 class="text-primary">
+                            TechSolutions.inc
+                        </h5>
+                        <p class="text-muted">
+                            2020-present
+                        </p>
+                        <p>
+                        Lead a team of developers working on enterprise-level projects. 
+                        Implemented Agile methodologies that improved team productivity by 30%.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- timeline 2 -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                    <!-- icon -->
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+
+                    <!-- content -->
+                    <div class="timeline-content">
+                        <h4>Web Developer</h4>
+                        <h5 class="text-primary">
+                            Digital Innovations LLC
+                        </h5>
+                        <p class="text-muted">
+                            2018 - 2020
+                        </p>
+                        <p>
+                         Developed responsive websites and web applications 
+                        using modern technologies like React, Vue, and Node.js.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- timeline 3 -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                    <!-- icon -->
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+
+                    <!-- content -->
+                    <div class="timeline-content">
+                        <h4>Junior Web Developer</h4>
+                        <h5 class="text-primary">
+                            Creative Minds Studio
+                        </h5>
+                        <p class="text-muted">
+                            2017 - 2018
+                        </p>
+                        <p>
+                         Designed and developed static and dynamic websites. 
+                        Worked on cross-browser compatibility and mobile responsiveness. Optimized website loading speed and SEO structure.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <!-- section heading -->
+            <h2 class="section-title" data-aos="fade-up">
+                Get In Touch
+            </h2>
+
+            <!-- contact card -->
+            <div class="row g-4">
+                <!-- card 1 -->
+                <div class="col-md-4">
+                    <div class="contact-card" data-aos="flip-left" data-aos-delay="300">
+                        <!-- icon -->
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+
+                        <!-- title -->
+                        <h4>Email</h4>
+
+                        <p>alexy@designhaven.com</p>
+                        <a href="mailto:alex@designhaven.com" class="btn btn-outline-primary mt-2">
+                            <span>Send Message</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 phone -->
+                <div class="col-md-4">
+                    <div class="contact-card" data-aos="flip-left" data-aos-delay="400">
+                        <!-- icon -->
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <!-- title -->
+                        <h4>Phone</h4>
+
+                        <p>+91 9867-9876</p>
+                        <a href="#" class="btn btn-outline-primary mt-2">
+                            <span>Call Now</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 Location -->
+                <div class="col-md-4">
+                    <div class="contact-card" data-aos="flip-left" data-aos-delay="500">
+                        <!-- icon -->
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+
+                        <!-- title -->
+                        <h4>Location</h4>
+
+                        <p>New Delhi Ashok Nagar, India</p>
+                        <a href="mailto:alex@designhaven.com" class="btn btn-outline-primary mt-2">
+                            <span>View Map</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container text-center">
+            <!-- logo -->
+            <div class="footer-logo">
+                Alexy <span>Portfolio</span>
+            </div>
+
+            <p class="mb-4">Let's create something amazing together</p>
+
+            <!-- social links -->
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+
+            </div>
+
+            <!-- horizontal line -->
+            <hr class="my-4">
+
+            <!-- Copyright Text -->
+            <p>&copy; 2026 TheAbhishekCodes. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- particle.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- AOS js -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom js -->
+    <script src="js/main.js"></script>
+</body>
+</html>

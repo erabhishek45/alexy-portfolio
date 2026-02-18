@@ -1,0 +1,874 @@
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <!-- 
+        navbar             → Bootstrap ka main navbar class
+        navbar-expand-lg   → Large screen (lg) se upar full navbar show hoga, 
+                              usse chhoti screen par collapse hoga
+        navbar-dark        → Dark theme ke liye (dark background + light text)
+        fixed-top          → Navbar page ke top par fixed rahega
+    -->
+
+    <div class="container">
+        <!-- container → Content ko center align karta hai aur fixed width deta hai -->
+
+        <!-- Brand / Logo -->
+        <a class="navbar-brand" href="#">
+            Dev<span>Portfolio</span>
+        </a>
+        <!-- navbar-brand → Website ka logo ya brand name -->
+
+        <!-- Toggle Button (Mobile View ke liye) -->
+        <button class="navbar-toggler" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav">
+            <!-- 
+                navbar-toggler  → Hamburger button
+                data-bs-toggle  → Collapse feature activate karta hai
+                data-bs-target  → Jis element ko collapse karna hai (id = navbarNav)
+            -->
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapsible Menu Section -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- 
+                collapse              → Hidden by default (mobile view me)
+                navbar-collapse       → Navbar ke items ke liye wrapper
+                id="navbarNav"        → Toggle button isi ko control karega
+            -->
+
+            <!-- Navigation Links -->
+            <ul class="navbar-nav ms-auto">
+                <!-- 
+                    navbar-nav → Nav items ka group
+                    ms-auto    → Margin start auto (links right side shift ho jayenge)
+                -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#experience">Experience</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+                <!-- 
+                    nav-item → List item wrapper
+                    nav-link → Actual clickable link
+                    href="#section" → Page ke particular section par scroll karega
+                -->
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Navbar End -->
+
+
+<!-- Hero Section Start -->
+<section class="hero">
+    <!-- hero → Custom CSS class (background, height, positioning ke liye use hoti hai) -->
+
+    <!-- Particle Background Container -->
+    <div id="particles-js"></div>
+    <!-- 
+        particles-js → Particle.js library ke liye canvas container
+        Iske andar animated background particles render hote hain
+    -->
+
+    <div class="container">
+        <!-- container → Content ko center align karta hai (Bootstrap layout) -->
+
+        <div class="row align-items-center">
+            <!-- 
+                row → Bootstrap grid row
+                align-items-center → Vertically center align karega columns ko
+            -->
+
+            <!-- Left Side Content (Text Section) -->
+            <div class="col-lg-6 hero-content" 
+                 data-aos="fade-right" 
+                 data-aos-duration="1000">
+                <!-- 
+                    col-lg-6 → Large screen par 6 columns (half width)
+                    hero-content → Custom styling
+                    data-aos → AOS animation (fade-right effect)
+                    data-aos-duration → Animation time (1000ms)
+                -->
+
+                <!-- Badge / Role Title -->
+                <span class="hero-badge">Full Stack Developer</span>
+
+                <!-- Main Heading -->
+                <h1 class="display-4 fw-bold mb-3">
+                    Turning Ideas Into Digital Reality
+                </h1>
+                <!-- 
+                    display-4 → Large heading size
+                    fw-bold → Bold font weight
+                    mb-3 → Margin bottom spacing
+                -->
+
+                <!-- Short Description -->
+                <p class="lead mb-4">
+                    I create beautiful, functional, and user-centered digital 
+                    experiences that help businesses grow and stand out in 
+                    the digital landscape.
+                </p>
+                <!-- 
+                    lead → Slightly bigger paragraph text
+                    mb-4 → Margin bottom spacing
+                -->
+
+                <!-- Buttons Section -->
+                <div class="d-flex gap-3">
+                    <!-- 
+                        d-flex → Flexbox layout
+                        gap-3 → Buttons ke beech spacing
+                    -->
+
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                    </a>
+                    <!-- btn btn-primary → Primary styled button -->
+
+                    <a href="#contact" class="btn btn-outline-primary">
+                        <span>Contact Me</span>
+                    </a>
+                    <!-- btn-outline-primary → Border button style -->
+                </div>
+            </div>
+
+            <!-- Right Side Content (Profile Image Section) -->
+            <div class="col-lg-6 text-center mt-5 mt-lg-0" 
+                 data-aos="fade-left" 
+                 data-aos-duration="1000">
+                <!-- 
+                    col-lg-6 → Large screen par half width
+                    text-center → Image center align
+                    mt-5 → Small screen par top margin
+                    mt-lg-0 → Large screen par margin remove
+                    fade-left → AOS animation
+                -->
+
+                <div class="profile-container">
+                    <!-- Custom wrapper for image styling -->
+
+                    <div class="profile-bg"></div>
+                    <!-- Background shape / design element -->
+
+                    <!-- Profile Image -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                         alt="Profile"
+                         class="profile-img">
+                    <!-- profile-img → Custom styling (circle, shadow, etc.) -->
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Hero Section End -->
+
+
+<!-- About Section Start -->
+<section id="about">
+    <!-- id="about" → Navbar ke link (#about) se scroll ke liye -->
+
+    <div class="container">
+        <!-- container → Content ko center align karta hai (Bootstrap layout) -->
+
+        <!-- Section Heading -->
+        <h2 class="section-title" data-aos="fade-up">
+            About Me
+        </h2>
+        <!-- 
+            section-title → Custom CSS heading style
+            data-aos="fade-up" → Scroll animation (AOS library)
+        -->
+
+        <!-- About Card Wrapper -->
+        <div class="about-card" 
+             data-aos="fade-up" 
+             data-aos-delay="200">
+            <!-- 
+                about-card → Custom card design (background, padding, shadow)
+                data-aos-delay="200" → 200ms delay animation
+            -->
+
+            <div class="row">
+                <!-- Main Row (2 Columns Layout) -->
+
+                <!-- Left Column (About Text) -->
+                <div class="col-lg-6">
+                    <!-- col-lg-6 → Large screen par half width -->
+
+                    <p class="lead">
+                        I'm a passionate developer with over 5 years of experience creating digital products that users love.
+                    </p>
+                    <!-- lead → Highlighted paragraph (thoda bada font) -->
+
+                    <p>
+                        My expertise lies in combining creative design with technical implementation to deliver seamless user experiences. I believe in a collaborative approach to projects, working closely with clients to bring their vision to life.
+                    </p>
+
+                    <p>
+                        When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying the outdoors.
+                    </p>
+                </div>
+
+                <!-- Right Column (Statistics Section) -->
+                <div class="col-lg-6">
+
+                    <!-- Nested Row for Stats Cards -->
+                    <div class="row">
+
+                        <!-- Stat Card 1 -->
+                        <div class="col-6 mb-4">
+                            <!-- col-6 → 50% width (2 cards per row)
+                                 mb-4 → Margin bottom -->
+                            <div class="stat-card" 
+                                 data-aos="flip-left" 
+                                 data-aos-delay="300">
+                                <!-- flip-left → Card animation -->
+                                <div class="stat-number">42+</div>
+                                <p>Projects Completed</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 2 -->
+                        <div class="col-6 mb-4">
+                            <div class="stat-card" 
+                                 data-aos="flip-left" 
+                                 data-aos-delay="400">
+                                <div class="stat-number">5+</div>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 3 -->
+                        <div class="col-6">
+                            <div class="stat-card" 
+                                 data-aos="flip-left" 
+                                 data-aos-delay="500">
+                                <div class="stat-number">36+</div>
+                                <p>Happy Clients</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 4 -->
+                        <div class="col-6">
+                            <div class="stat-card" 
+                                 data-aos="flip-left" 
+                                 data-aos-delay="600">
+                                <div class="stat-number">12+</div>
+                                <p>Awards Received</p>
+                            </div>
+                        </div>
+
+                        <!-- 
+                            col-6 layout → Total 4 cards (2 per row)
+                            data-aos-delay → Har card thoda late animate hoga
+                        -->
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- About Section End -->
+
+
+<!-- Skills Section Start -->
+<section id="skills" class="bg-dark-custom">
+    <!-- 
+        id="skills" → Navbar ke link (#skills) se scroll karega
+        bg-dark-custom → Custom dark background class
+    -->
+
+    <div class="container">
+        <!-- container → Content ko center align karta hai -->
+
+        <!-- Section Title -->
+        <h2 class="section-title" data-aos="fade-up">
+            My Skills
+        </h2>
+        <!-- 
+            section-title → Custom heading style
+            data-aos="fade-up" → Scroll animation effect
+        -->
+
+        <!-- Skills Wrapper -->
+        <div class="skills-container" 
+             data-aos="fade-up" 
+             data-aos-delay="200">
+            <!-- 
+                skills-container → Custom wrapper styling
+                data-aos-delay="200" → Animation delay
+            -->
+
+            <!-- Skills Grid -->
+            <div class="row g-4">
+                <!-- 
+                    row → Bootstrap grid row
+                    g-4 → Grid gap (spacing between columns)
+                -->
+
+                <!-- Skill Card 1 -->
+                <div class="col-md-4">
+                    <!-- 
+                        col-md-4 → Medium screen se 3 cards per row
+                        (12 columns / 4 = 3 items per row)
+                    -->
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="300">
+                        <!-- flip-up → Card animation -->
+                        
+                        <div class="skill-icon">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <!-- Font Awesome React icon -->
+
+                        <h4>React Development</h4>
+                        <p>
+                            Building modern, responsive user interfaces 
+                            with React and related technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="col-md-4">
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="400">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Backend Development</h4>
+                        <p>
+                            Creating robust server-side applications 
+                            with Node.js, Express, and databases.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="col-md-4">
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="500">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Mobile Development</h4>
+                        <p>
+                            Developing cross-platform mobile applications 
+                            with React Native and Flutter.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="col-md-4">
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="600">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Database Management</h4>
+                        <p>
+                            Working with SQL and NoSQL databases 
+                            to store and manage application data.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 5 -->
+                <div class="col-md-4">
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="700">
+                        <div class="skill-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Cloud Services</h4>
+                        <p>
+                            Deploying and managing applications 
+                            on cloud platforms like AWS and Azure.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill Card 6 -->
+                <div class="col-md-4">
+                    <div class="skill-card" 
+                         data-aos="flip-up" 
+                         data-aos-delay="800">
+                        <div class="skill-icon">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <h4>DevOps</h4>
+                        <p>
+                            Implementing CI/CD pipelines and automation 
+                            for efficient development workflows.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 
+                    Total 6 skill cards
+                    Each uses AOS flip animation with increasing delay
+                -->
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Skills Section End -->
+
+<!-- Projects Section Start -->
+<section id="projects">
+    <!-- id="projects" → Navbar ke link (#projects) se scroll karega -->
+
+    <div class="container">
+        <!-- container → Content ko center align karta hai -->
+
+        <!-- Section Heading -->
+        <h2 class="section-title" data-aos="fade-up">
+            Featured Projects
+        </h2>
+        <!-- 
+            section-title → Custom heading style
+            data-aos="fade-up" → Scroll animation effect
+        -->
+
+        <!-- Projects Grid -->
+        <div class="row g-4">
+            <!-- 
+                row → Bootstrap grid row
+                g-4 → Columns ke beech spacing
+            -->
+
+            <!-- Project Card 1 -->
+            <div class="col-md-6 col-lg-4">
+                <!-- 
+                    col-md-6 → Medium screen par 2 cards per row
+                    col-lg-4 → Large screen par 3 cards per row
+                -->
+                <div class="project-card" 
+                     data-aos="fade-up" 
+                     data-aos-delay="300">
+                    <!-- Card animation with delay -->
+
+                    <!-- Project Image -->
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="Project 1" 
+                         class="project-img">
+                    <!-- project-img → Custom styling (fixed height, object-fit, etc.) -->
+
+                    <!-- Project Content -->
+                    <div class="project-content">
+
+                        <!-- Technology Tags -->
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                        </div>
+
+                        <!-- Project Title -->
+                        <h4>E-commerce Platform</h4>
+
+                        <!-- Short Description -->
+                        <p>
+                            A full-stack e-commerce solution with product 
+                            management, cart, and payment integration.
+                        </p>
+
+                        <!-- View Button -->
+                        <a href="#" class="btn btn-outline-primary mt-3">
+                            <span>View Project</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card" 
+                     data-aos="fade-up" 
+                     data-aos-delay="400">
+
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="Project 2" 
+                         class="project-img">
+
+                    <div class="project-content">
+
+                        <div class="project-tags">
+                            <span class="project-tag">React Native</span>
+                            <span class="project-tag">Firebase</span>
+                        </div>
+
+                        <h4>Fitness App</h4>
+
+                        <p>
+                            A mobile application for tracking workouts, 
+                            nutrition, and fitness progress.
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary mt-3">
+                            <span>View Project</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card" 
+                     data-aos="fade-up" 
+                     data-aos-delay="500">
+
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="Project 3" 
+                         class="project-img">
+
+                    <div class="project-content">
+
+                        <div class="project-tags">
+                            <span class="project-tag">Vue.js</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+
+                        <h4>Analytics Dashboard</h4>
+
+                        <p>
+                            A comprehensive dashboard for visualizing 
+                            business metrics and data analytics.
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary mt-3">
+                            <span>View Project</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 
+                Total 3 project cards
+                Animation delay: 300ms → 400ms → 500ms
+                Responsive Layout:
+                - Small screen → 1 per row
+                - Medium screen → 2 per row
+                - Large screen → 3 per row
+            -->
+
+        </div>
+    </div>
+</section>
+<!-- Projects Section End -->
+
+
+<!-- Experience Section Start -->
+<section id="experience" class="bg-dark-custom">
+    <!-- 
+        id="experience" → Navbar ke link (#experience) se scroll karega
+        bg-dark-custom → Custom dark background styling
+    -->
+
+    <div class="container">
+        <!-- container → Content center align aur responsive width -->
+
+        <!-- Section Heading -->
+        <h2 class="section-title" data-aos="fade-up">
+            Work Experience
+        </h2>
+        <!-- 
+            section-title → Custom heading style
+            data-aos="fade-up" → Scroll animation effect
+        -->
+
+        <!-- Timeline Wrapper -->
+        <div class="timeline">
+            <!-- timeline → Custom vertical timeline layout -->
+
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item" 
+                 data-aos="fade-right" 
+                 data-aos-delay="300">
+                <!-- 
+                    timeline-item → Single experience block
+                    fade-right → Right side se animation
+                -->
+
+                <!-- Timeline Icon -->
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <!-- Font Awesome briefcase icon -->
+
+                <!-- Timeline Content -->
+                <div class="timeline-content">
+                    <h4>Senior Full Stack Developer</h4>
+
+                    <h5 class="text-primary">
+                        TechSolutions Inc.
+                    </h5>
+                    <!-- text-primary → Highlight company name -->
+
+                    <p class="text-muted">2020 - Present</p>
+                    <!-- text-muted → Light color for date -->
+
+                    <p>
+                        Lead a team of developers working on enterprise-level projects. 
+                        Implemented Agile methodologies that improved team productivity by 30%.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item" 
+                 data-aos="fade-left" 
+                 data-aos-delay="400">
+                <!-- 
+                    fade-left → Alternate animation direction
+                -->
+
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="timeline-content">
+                    <h4>Web Developer</h4>
+
+                    <h5 class="text-primary">
+                        Digital Innovations LLC
+                    </h5>
+
+                    <p class="text-muted">2018 - 2020</p>
+
+                    <p>
+                        Developed responsive websites and web applications 
+                        using modern technologies like React, Vue, and Node.js.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item" 
+                 data-aos="fade-right" 
+                 data-aos-delay="500">
+
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="timeline-content">
+                    <h4>Frontend Developer</h4>
+
+                    <h5 class="text-primary">
+                        Creative Web Agency
+                    </h5>
+
+                    <p class="text-muted">2016 - 2018</p>
+
+                    <p>
+                        Created user interfaces for web applications. 
+                        Collaborated with designers to ensure design integrity 
+                        in final products.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 
+                Total 3 timeline items
+                Animation alternates (right → left → right)
+                Delay increases (300ms → 400ms → 500ms)
+            -->
+
+        </div>
+    </div>
+</section>
+<!-- Experience Section End -->
+
+<!-- Contact Section Start -->
+<section id="contact">
+    <!-- id="contact" → Navbar ke link (#contact) se scroll karega -->
+
+    <div class="container">
+        <!-- container → Content center align aur responsive width -->
+
+        <!-- Section Heading -->
+        <h2 class="section-title" data-aos="fade-up">
+            Get In Touch
+        </h2>
+        <!-- 
+            section-title → Custom heading style
+            data-aos="fade-up" → Scroll animation
+        -->
+
+        <!-- Contact Cards Row -->
+        <div class="row g-4">
+            <!-- 
+                row → Bootstrap grid row
+                g-4 → Columns ke beech spacing
+            -->
+
+            <!-- Contact Card 1 (Email) -->
+            <div class="col-md-4">
+                <!-- 
+                    col-md-4 → Medium screen se 3 cards per row
+                    Small screen par 1 per row
+                -->
+                <div class="contact-card" 
+                     data-aos="flip-left" 
+                     data-aos-delay="300">
+                    <!-- flip-left → Card animation -->
+
+                    <!-- Icon -->
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <!-- Title -->
+                    <h4>Email</h4>
+
+                    <!-- Contact Info -->
+                    <p>alex@example.com</p>
+
+                    <!-- Action Button -->
+                    <a href="mailto:alex@example.com" 
+                       class="btn btn-outline-primary mt-2">
+                        <span>Send Message</span>
+                    </a>
+                    <!-- mailto: → Direct email open karega -->
+                </div>
+            </div>
+
+            <!-- Contact Card 2 (Phone) -->
+            <div class="col-md-4">
+                <div class="contact-card" 
+                     data-aos="flip-left" 
+                     data-aos-delay="400">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+
+                    <h4>Phone</h4>
+
+                    <p>+1 (123) 456-7890</p>
+
+                    <a href="tel:+11234567890" 
+                       class="btn btn-outline-primary mt-2">
+                        <span>Call Now</span>
+                    </a>
+                    <!-- tel: → Mobile par direct call karega -->
+                </div>
+            </div>
+
+            <!-- Contact Card 3 (Location) -->
+            <div class="col-md-4">
+                <div class="contact-card" 
+                     data-aos="flip-left" 
+                     data-aos-delay="500">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+
+                    <h4>Location</h4>
+
+                    <p>San Francisco, CA</p>
+
+                    <a href="#" 
+                       class="btn btn-outline-primary mt-2">
+                        <span>View Map</span>
+                    </a>
+                    <!-- Yahan Google Maps link add kar sakte hain -->
+                </div>
+            </div>
+
+            <!-- 
+                Total 3 contact cards
+                Animation delay: 300 → 400 → 500
+                Responsive:
+                - Mobile → 1 per row
+                - Tablet/Desktop → 3 per row
+            -->
+
+        </div>
+    </div>
+</section>
+<!-- Contact Section End -->
+
+
+<!-- Footer Section Start -->
+<footer>
+    <div class="container text-center">
+        <!-- 
+            container → Content center align
+            text-center → Sab content center me align
+        -->
+
+        <!-- Footer Logo / Brand -->
+        <div class="footer-logo">
+            Dev<span>Portfolio</span>
+        </div>
+        <!-- 
+            footer-logo → Custom styling for logo text
+            <span> → Highlighted part of brand
+        -->
+
+        <!-- Tagline / Message -->
+        <p class="mb-4">
+            Let's create something amazing together
+        </p>
+        <!-- mb-4 → Margin bottom spacing -->
+
+        <!-- Social Media Links -->
+        <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+            <a href="#"><i class="fab fa-behance"></i></a>
+            <!-- 
+                Font Awesome icons for social media
+                Links can be updated to actual profiles
+            -->
+        </div>
+
+        <!-- Horizontal Divider -->
+        <hr class="my-4">
+        <!-- 
+            my-4 → Margin top & bottom
+            Visual separation between social links and copyright
+        -->
+
+        <!-- Copyright Text -->
+        <p>
+            &copy; 2023 Developer Portfolio. All rights reserved.
+        </p>
+
+    </div>
+</footer>
+<!-- Footer Section End -->
